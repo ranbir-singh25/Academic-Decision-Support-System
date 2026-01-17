@@ -1,0 +1,6 @@
+Name: RAHUL
+Attendance: 75.0%
+Marks: 50.0
+CGPA: 6.0
+Status: SAFE
+---------------------------
